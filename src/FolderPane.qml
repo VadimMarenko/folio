@@ -187,7 +187,7 @@ FocusScope {
     function confirmBurn(path, drive) {
         const name = path.slice(path.lastIndexOf("/") + 1)
         openConfirm(qsTr("Burn %1?").arg(name),
-                    qsTr("Burning %1 erases everything on %2. This can't be undone.").arg(name, drive.title),
+                    qsTr("Burning %1 erases everything on %2. This can't be undone.").arg(name).arg(drive.title),
                     qsTr("Burn"), () => fileOps.burn(path, drive.id), true)
     }
 
